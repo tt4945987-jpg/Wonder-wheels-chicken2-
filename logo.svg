@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+<rect width="600" height="180" rx="36" fill="#fff8ed"/>
+<circle cx="92" cy="90" r="58" fill="#e63824"/>
+<path d="M62 105c13-31 43-40 61-17 9 12 7 31-7 39-22 13-44-2-54-22z" fill="#ffd447"/>
+<circle cx="93" cy="77" r="7" fill="#19130f"/><path d="M102 83l18 5-18 8" fill="#ff9f1c"/>
+<path d="M57 56c12-16 28-23 44-24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<text x="170" y="78" font-family="Arial, sans-serif" font-size="48" font-weight="900" fill="#19130f">WONDER</text>
+<text x="170" y="130" font-family="Arial, sans-serif" font-size="48" font-weight="900" fill="#e63824">WHEELS</text>
+<text x="485" y="122" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ff9f1c">CHICKEN</text>
+</svg>
